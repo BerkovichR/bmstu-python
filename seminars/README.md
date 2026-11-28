@@ -14,3 +14,4 @@
 10. [Модули](seminar_10/10_modules.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BerkovichR/bmstu-python/blob/main/seminars/seminar_10/10_modules.ipynb)
 11. [NumPy: одномерные массивы](seminar_11/11_numpy.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BerkovichR/bmstu-python/blob/main/seminars/seminar_11/11_numpy.ipynb)
 12. [NumPy: двумерные массивы](seminar_12/12_numpy.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BerkovichR/bmstu-python/blob/main/seminars/seminar_12/12_numpy.ipynb)
+13. [Файлы, кодировки, исключения](seminar_13/13_files.ipynb)

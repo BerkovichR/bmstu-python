@@ -18,6 +18,8 @@
    - [В формате pdf](lectures/05_lecture.pdf)
 6. Архитектура персонального компьютера
    - [В формате MarkDown](lectures/06_lecture.md)
+7. Файлы и форматы данных
+   - [В формате MarkDown](lectures/07_lecture.md)
 
 [Семинары](seminars/README.md)
 1. [Введение в язык Python](seminars/01_intro.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BerkovichR/bmstu-python/blob/main/seminars/01_intro.ipynb)
@@ -32,6 +34,7 @@
 10. [Модули](seminars/seminar_10/10_modules.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BerkovichR/bmstu-python/blob/main/seminars/seminar_10/10_modules.ipynb)
 11. [NumPy: одномерные массивы](seminars/seminar_11/11_numpy.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BerkovichR/bmstu-python/blob/main/seminars/seminar_11/11_numpy.ipynb)
 12. [NumPy: двумерные массивы](seminars/seminar_12/12_numpy.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BerkovichR/bmstu-python/blob/main/seminars/seminar_12/12_numpy.ipynb)
+13. [Файлы, кодировки, исключения](seminars/seminar_13/13_files.ipynb)
 
 [Лабораторные работы](labs/README.md)
 1. Лабораторная работа No1. 
@@ -41,4 +44,5 @@
 
 [Варианты вопросов к рубежному контролю №1](RK/RK_1.md)
 
-[Инструкция для Chrome при некорректном отображении Markdown](MarkdownViewer.md)
+[Инструкция для Chrome при некорректном отображении Markdown](Useful/MarkdownViewer.md)
+[Программы для рисования блок-схем](Useful/Diagrams.md)
